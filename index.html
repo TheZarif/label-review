@@ -6,12 +6,18 @@
   <meta name="robots" content="noindex, nofollow">
   <meta name="referrer" content="no-referrer">
   <title>Label review</title>
-  <link rel="stylesheet" href="style.css?v=20261224085218">
+  <script>
+    // Never use a private link over plain HTTP.
+    if (location.protocol === 'http:' && !/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      location.replace('https://' + location.host + location.pathname + location.search + location.hash);
+    }
+  </script>
+  <link rel="stylesheet" href="style.css?v=20261224085321">
 </head>
 <body>
   <header id="top"><a href="#/">Label review</a><nav id="nav"></nav></header>
   <main id="app"><p class="pad">Loading…</p></main>
   <div id="toast" role="status" aria-live="polite"></div>
-  <script type="module" src="app.js?v=20261224085218"></script>
+  <script type="module" src="app.js?v=20261224085321"></script>
 </body>
 </html>

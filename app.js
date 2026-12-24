@@ -1,7 +1,7 @@
 // Label review: Supabase sign-in and database, no build step.
 // #/join/<name>/<secret> signs in from a private link · #/ list · #/item/<id> · #/codebook
 import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
-import { CONFIG } from './config.js?v=20261224085218';
+import { CONFIG } from './config.js?v=20261224085321';
 
 const sb = createClient(CONFIG.url, CONFIG.key, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: false } });
 const DOMAIN = 'reviewer.example.com';
